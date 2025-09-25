@@ -16,5 +16,8 @@ func main() {
 	// methods.CallConstanta()
 
 	//Operator
-	methods.CallOperator()
+	// methods.CallOperator()
+
+	//Condition\
+	methods.CallCondition()
 }
